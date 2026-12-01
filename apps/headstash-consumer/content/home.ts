@@ -31,7 +31,7 @@ export const home = {
     eyebrow: "Heads only · est 2026",
     headline: "Save the receipt.\nStash the brand.",
     subcopy:
-      "One app for every brand you buy. Upload your dispensary receipts, earn real merch and access from the brands themselves. No coupons. No percent-off. No dispensary loyalty hoops.",
+      "One app for every brand you buy. Upload your dispensary receipts, earn real merch, drops and access from the brands themselves. Never cannabis, never cash. No dispensary loyalty hoops.",
     primaryCta: { label: "Start your stash ↗", href: "#start" },
     secondaryCta: { label: "How it works", href: "#how" },
     receipt: {
@@ -160,7 +160,7 @@ export const home = {
       {
         question: "Is this a discount program?",
         answer:
-          "No. Brands reward you with their merch, drops, or access. Never coupons, never percent-off.",
+          "Not on cannabis. Brands reward you with their own merch, drops and access, and sometimes member pricing on that merch. Never cannabis, never cash, never a discount at the dispensary.",
       },
       {
         question: "Can I share receipts with a friend?",
