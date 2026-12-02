@@ -248,10 +248,10 @@ export const home = {
   },
   pricing: {
     eyebrow: "Pricing",
-    headline: "Ten founding partners. Seven slots remain.",
+    headline: "One price. $1,500 a month.",
     slotCounter: { label: "Founding slots", remaining: "7", total: "10" },
     intro:
-      "The first ten brands to sign get founding partner pricing - $1,500/month flat for life, onboarding fee waived. Case study rights and co-marketing baked in. After the tenth slot fills, standard pricing applies.",
+      "The first ten brands to sign get founding partner pricing - $1,500/month flat for life, onboarding fee waived. Case study rights and co-marketing baked in. After the tenth slot fills the price is the same $1,500/month, on an annual contract with a $4,995 onboarding fee.",
     founding: {
       badge: "Founding partner",
       subheading: "First 10 brands only",
@@ -271,8 +271,8 @@ export const home = {
       cta: { label: "Claim a founding slot ↗", href: "#cta" },
     },
     standard: {
-      label: "Standard · brand 11 onward",
-      price: "$3,500",
+      label: "After the first ten",
+      price: "$1,500",
       cadence: "/ month",
       tagline: "Flat platform fee. No rev share. No per-receipt costs.",
       pill: "+ $4,995 one-time onboarding",
@@ -280,7 +280,7 @@ export const home = {
         "Full platform: admin, consumer PWA, Shopify sync, data export",
         "Standard onboarding and training",
         "12-month annual contract",
-        "Price adjustable annually",
+        "Price guaranteed for each contract year",
       ],
       excluded: [
         "Founding partner branding",
