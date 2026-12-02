@@ -251,7 +251,7 @@ export const home = {
     headline: "Ten founding partners. Seven slots remain.",
     slotCounter: { label: "Founding slots", remaining: "7", total: "10" },
     intro:
-      "The first ten brands to sign get founding partner pricing - $1,500/month flat, locked for 24 months, onboarding fee waived. Case study rights and co-marketing baked in. After the tenth slot fills, standard pricing applies.",
+      "The first ten brands to sign get founding partner pricing - $1,500/month flat for life, onboarding fee waived. Case study rights and co-marketing baked in. After the tenth slot fills, standard pricing applies.",
     founding: {
       badge: "Founding partner",
       subheading: "First 10 brands only",
@@ -260,7 +260,7 @@ export const home = {
       tagline: "Flat platform fee. No rev share. No per-receipt costs.",
       pill: "$4,995 onboarding · waived",
       whatYouGet: [
-        "Founder rate locked for 24 months",
+        "Founder rate locked for life",
         "$4,995 onboarding fee waived",
         "Founding partner branding on getheadstash.com",
         "Direct input on roadmap priorities",
@@ -334,7 +334,7 @@ export const home = {
     id: "cta",
     eyebrow: "7 of 10 founding slots remain",
     headline: "Ready to own your customer?",
-    body: "Founding partner pricing is $1,500/month flat, onboarding waived, locked for 24 months. Seven brands can still claim it.",
+    body: "Founding partner pricing is $1,500/month flat for life, onboarding waived. Seven brands can still claim it.",
     inputPlaceholder: "you@brand.com",
     button: "Claim a slot ↗",
     fallback: "Or email direct: hello@getheadstash.com",
