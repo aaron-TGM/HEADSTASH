@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 
 // The brand one-pager as a web page: the same copy as the printable version,
 // laid out for a phone first because it is mostly opened from a text message.
+// The "Download PDF" file is public/headstash-one-pager.pdf, rendered from
+// print/one-pager.html (pnpm --filter headstash-b2b pdf:one-pager); change both together.
 
 const TITLE = "You pulled them into the store. Now keep them.";
 const DESCRIPTION =
-  "Headstash is a retailer-agnostic loyalty program that gives cannabis brands a direct, real relationship with the people who buy them.";
+  "Headstash is a retailer-agnostic loyalty program that gives cannabis brands a direct, real relationship with the people who actually purchase.";
 
 export const metadata: Metadata = {
   title: "For cannabis brands",
@@ -108,8 +110,28 @@ export default function OnePagerPage() {
             shelf. The retailer keeps the customer.{" "}
             <strong className="font-medium">Headstash</strong> is a
             retailer-agnostic loyalty program that gives your brand a direct,
-            real relationship with the people who buy you.
+            real relationship with the people who actually purchase.
           </p>
+          <a
+            href="/headstash-one-pager.pdf"
+            download="Headstash one-pager.pdf"
+            className="inline-flex min-h-[44px] items-center gap-2 self-start rounded-[4px] border border-bone px-4 text-[15px] font-medium text-bone no-underline hover:bg-ash"
+          >
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" />
+            </svg>
+            Download PDF
+          </a>
         </div>
       </header>
 
