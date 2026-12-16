@@ -250,7 +250,7 @@ export const home = {
     eyebrow: "Pricing",
     headline: "One price. $500 a month per brand.",
     intro:
-      "Every brand pays the same flat fee, and that is the whole price list. Headstash is live, so you can start now.",
+      "One flat fee per brand, with nothing added on top. Headstash is live, so you can start now.",
     plan: {
       label: "Every brand · live now",
       price: "$500",
@@ -259,15 +259,16 @@ export const home = {
       covers: [
         "No onboarding fee. We handle the technical setup with you.",
         "No rev share and no per-receipt costs",
+        "No annual contract. Cancel with 30 days' notice.",
         "No extra charge for Klaviyo setup and starter flows",
-        "Running several brands? Each one is $500 a month.",
+        "Running several brands? Ask us about multi-brand pricing.",
       ],
       cta: { label: "Get started ↗", href: "#cta" },
     },
     math: {
       label: "A year on Headstash",
-      headline: "$6,000 per brand. Nothing else.",
-      body: "$500 x 12 months for each brand. No onboarding fee, no surprise invoices. You keep every dollar of merch revenue the program drives.",
+      headline: "$6,000 a year. Nothing else.",
+      body: "$500 x 12 months for one brand. No onboarding fee, no surprise invoices. You keep every dollar of merch revenue the program drives.",
     },
     faq: {
       eyebrow: "Pricing questions",
@@ -295,7 +296,7 @@ export const home = {
         {
           question: "Can I cancel?",
           answer:
-            "Data export is included - if you leave, you leave with everything: receipts, users, ledger, redemptions. Your customer, your data.",
+            "Yes. There is no annual contract; cancel with 30 days' notice. Data export is included - if you leave, you leave with everything: receipts, users, ledger, redemptions. Your customer, your data.",
         },
       ],
     },
