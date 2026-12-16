@@ -137,7 +137,13 @@ export const home = {
         logoAlt: "Connected logo",
         value: "Locked in",
       },
-      { kind: "text", label: "Brand 03", value: "Locked in" },
+      {
+        kind: "logo",
+        label: "Brand 03",
+        logoSrc: "/partners/oakfruitland-brand.png",
+        logoAlt: "Oakfruitland logo",
+        value: "Locked in",
+      },
     ] satisfies AvailableBrand[],
   },
   faq: {
