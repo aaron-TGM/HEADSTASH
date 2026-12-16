@@ -29,14 +29,14 @@ type BridgeIntegration = {
 export const home = {
   nav: {
     wordmark: "HEADSTASH",
-    cta: { label: "Request access ↗", href: "#cta" },
+    cta: { label: "Get started ↗", href: "#cta" },
   },
   hero: {
     eyebrow: "The loyalty layer for cannabis brands",
     headline: "Own your customer.",
     subcopy:
       "Headstash is the infrastructure that turns dispensary receipts into direct customer relationships. Your buyers upload. You see the data. Your Shopify merch moves. The retailer stays out of it.",
-    primaryCta: { label: "Request early access ↗", href: "#cta" },
+    primaryCta: { label: "Get started ↗", href: "#cta" },
     secondaryCta: { label: "See it working", href: "#how" },
   },
   gap: {
@@ -248,51 +248,26 @@ export const home = {
   },
   pricing: {
     eyebrow: "Pricing",
-    headline: "One price. $1,500 a month.",
-    slotCounter: { label: "Founding slots", remaining: "7", total: "10" },
+    headline: "One price. $500 a month per brand.",
     intro:
-      "The first ten brands to sign get founding partner pricing - $1,500/month flat for life, onboarding fee waived. Case study rights and co-marketing baked in. After the tenth slot fills the price is the same $1,500/month, on an annual contract with a $4,995 onboarding fee.",
-    founding: {
-      badge: "Founding partner",
-      subheading: "First 10 brands only",
-      price: "$1,500",
-      cadence: "/ month",
-      tagline: "Flat platform fee. No rev share. No per-receipt costs.",
-      pill: "$4,995 onboarding · waived",
-      whatYouGet: [
-        "Founder rate locked for life",
-        "$4,995 onboarding fee waived",
-        "Founding partner branding on getheadstash.com",
-        "Direct input on roadmap priorities",
-        "Co-marketing: press, case study, conference placement",
-        "Full platform: admin, consumer PWA, Shopify sync, data export",
-        "12-month term, month-to-month after",
+      "Every brand pays the same flat fee, and that is the whole price list. Headstash is live, so you can start now.",
+    plan: {
+      label: "Every brand · live now",
+      price: "$500",
+      cadence: "/ month per brand",
+      tagline: "Flat platform fee. Nothing else.",
+      covers: [
+        "No onboarding fee. We handle the technical setup with you.",
+        "No rev share and no per-receipt costs",
+        "No extra charge for Klaviyo setup and starter flows",
+        "Running several brands? Each one is $500 a month.",
       ],
-      cta: { label: "Claim a founding slot ↗", href: "#cta" },
-    },
-    standard: {
-      label: "After the first ten",
-      price: "$1,500",
-      cadence: "/ month",
-      tagline: "Flat platform fee. No rev share. No per-receipt costs.",
-      pill: "+ $4,995 one-time onboarding",
-      whatYouGet: [
-        "Full platform: admin, consumer PWA, Shopify sync, data export",
-        "Standard onboarding and training",
-        "12-month annual contract",
-        "Price guaranteed for each contract year",
-      ],
-      excluded: [
-        "Founding partner branding",
-        "Co-marketing placements",
-        "Roadmap input priority",
-      ],
-      availability: "Available after the founding ten fill.",
+      cta: { label: "Get started ↗", href: "#cta" },
     },
     math: {
-      label: "Founding partner year one",
-      headline: "$18,000 flat. Nothing else.",
-      body: "$1,500 x 12 months. No rev share, no per-receipt fees, no surprise invoices. Onboarding is waived. You keep every dollar of incremental merch revenue the program drives. Most founding partners should see payback inside quarter one from merch velocity alone, before counting the data or the customer relationship.",
+      label: "A year on Headstash",
+      headline: "$6,000 per brand. Nothing else.",
+      body: "$500 x 12 months for each brand. No onboarding fee, no surprise invoices. You keep every dollar of merch revenue the program drives.",
     },
     faq: {
       eyebrow: "Pricing questions",
@@ -310,12 +285,7 @@ export const home = {
         {
           question: "Is there really no rev share?",
           answer:
-            "No rev share, no take-rate, no percentage of redemption value. Flat monthly platform fee. You keep 100% of the merch revenue the program drives.",
-        },
-        {
-          question: "What happens at month 13?",
-          answer:
-            "Founding partners go month-to-month at the locked $1,500 rate through month 24. Standard contracts renew annually with market-rate pricing.",
+            "None. $500 a month per brand, flat. No onboarding fee, no take-rate on redemptions, no per-receipt cost. You keep 100% of the merch revenue the program drives.",
         },
         {
           question: "Who pays for the merch that gets redeemed?",
@@ -325,18 +295,18 @@ export const home = {
         {
           question: "Can I cancel?",
           answer:
-            "12-month term, then month-to-month. Data export is included - if you leave, you leave with everything: receipts, users, ledger, redemptions. Your customer, your data.",
+            "Data export is included - if you leave, you leave with everything: receipts, users, ledger, redemptions. Your customer, your data.",
         },
       ],
     },
   },
   cta: {
     id: "cta",
-    eyebrow: "7 of 10 founding slots remain",
+    eyebrow: "Live now",
     headline: "Ready to own your customer?",
-    body: "Founding partner pricing is $1,500/month flat for life, onboarding waived. Seven brands can still claim it.",
+    body: "$500 a month per brand, flat. No onboarding fee, nothing else to pay.",
     inputPlaceholder: "you@brand.com",
-    button: "Claim a slot ↗",
+    button: "Get started ↗",
     fallback: "Or email direct: hello@getheadstash.com",
   },
   footer: {
