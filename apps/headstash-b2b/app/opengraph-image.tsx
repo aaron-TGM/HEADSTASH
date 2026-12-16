@@ -76,9 +76,12 @@ export default async function OpenGraphImage() {
               lineHeight: 0.92,
               letterSpacing: "0.005em",
               color: "#EDE4D0",
+              display: "flex",
+              flexDirection: "column",
             }}
           >
-            Own your<br />customer.
+            <span>Own your</span>
+            <span>customer.</span>
           </div>
         </div>
 
@@ -112,7 +115,7 @@ export default async function OpenGraphImage() {
               letterSpacing: "0.24em",
             }}
           >
-            EARLY ACCESS · JUNE 2026
+            LIVE NOW
           </div>
         </div>
       </div>

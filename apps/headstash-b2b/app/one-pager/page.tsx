@@ -218,16 +218,16 @@ export default function OnePagerPage() {
           </figure>
           <div className="flex flex-col gap-2 border-t-2 border-onyx pt-3">
             <span className={`${LABEL} text-ash`}>
-              Founding partners · first 10 brands
+              One price · live now
             </span>
             <div className="flex flex-wrap items-baseline gap-2">
               <span className="font-blunt text-[34px] uppercase leading-none">
-                $1,500/mo
+                $500/mo
               </span>
-              <span className="text-[14px] font-medium">flat, lifetime</span>
+              <span className="text-[14px] font-medium">per brand, flat</span>
             </div>
             <p className="m-0 text-[15px] leading-[1.5] text-ash">
-              Onboarding waived. Klaviyo setup included. No rev share, no
+              No onboarding fee. Klaviyo setup included. No rev share, no
               per-receipt fees.
             </p>
             <a
