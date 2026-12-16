@@ -259,6 +259,7 @@ export const home = {
       covers: [
         "No onboarding fee. We handle the technical setup with you.",
         "No rev share and no per-receipt costs",
+        "No annual contract. Cancel with 30 days' notice.",
         "No extra charge for Klaviyo setup and starter flows",
         "Running several brands? Each one is $500 a month.",
       ],
@@ -295,7 +296,7 @@ export const home = {
         {
           question: "Can I cancel?",
           answer:
-            "Data export is included - if you leave, you leave with everything: receipts, users, ledger, redemptions. Your customer, your data.",
+            "Yes. There is no annual contract; cancel with 30 days' notice. Data export is included - if you leave, you leave with everything: receipts, users, ledger, redemptions. Your customer, your data.",
         },
       ],
     },
